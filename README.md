@@ -87,24 +87,15 @@
 </p>
 
 ---
-
 ### 🏆 Trophées GitHub
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Firstmars01&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophées GitHub" />
+    <img src="https://github-profile-trophy-tau.vercel.app/?username=Firstmars01&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophées GitHub" />
   </a>
 </p>
 
 ---
-
-### 📫 Me contacter
-
-<p align="center">
-  <a href="https://github.com/Firstmars01" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fe428e,50:a91d3a,100:1a1b27&height=100&section=footer" width="100%" alt="Footer" />
