@@ -91,7 +91,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy-tau.vercel.app/?username=Firstmars01&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophées GitHub" />
+    <img src="https://github-profile-trophy.vercel.app/?username=Firstmars01&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophées GitHub" />
   </a>
 </p>
 
